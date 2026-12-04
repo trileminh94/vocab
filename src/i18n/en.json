@@ -1,0 +1,6 @@
+{
+  "%n due": { "one": "%n due", "other": "%n due" },
+  "%n words": { "one": "%n word", "other": "%n words" },
+  "%n left": { "one": "%n left", "other": "%n left" },
+  "%n reps": { "one": "%n rep", "other": "%n reps" }
+}

@@ -1,0 +1,23 @@
+{
+  "%n due": { "other": "%n từ đến hạn" },
+  "%n words": { "other": "%n từ" },
+  "%n left": { "other": "còn %n" },
+  "%n reps": { "other": "%n lần ôn" },
+  "reminders on": "đang nhắc",
+  "reminders off": "tắt nhắc",
+  "Space to reveal": "Space để xem nghĩa",
+  "1 again · 2 good": "1 quên · 2 nhớ",
+  "All caught up ✓": "Đã ôn hết ✓",
+  "Session done ✓": "Xong phiên ôn ✓",
+  "L to browse your words": "L để xem kho từ",
+  "L for the library, Q to quit": "L xem kho từ, Q thoát",
+  "due": "đến hạn",
+  "No words yet — an agent will add them as you learn": "Chưa có từ nào — agent sẽ thêm khi bạn học",
+  "reveal answer, then mark good": "xem nghĩa, rồi đánh dấu nhớ",
+  "again / good": "quên / nhớ",
+  "toggle the library": "bật/tắt kho từ",
+  "remove the selected word": "xóa từ đang chọn",
+  "toggle reminders": "bật/tắt nhắc",
+  "this help": "trợ giúp này",
+  "quit": "thoát"
+}

@@ -1,0 +1,6 @@
+[Unit]
+Description=vocab vocabulary reminder
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/vocab notify

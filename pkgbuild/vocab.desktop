@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=vocab
+Comment=Spaced-repetition reminders for the English words you are learning
+Name[vi]=vocab
+Comment[vi]=Nhắc ôn những từ tiếng Anh bạn đang học
+Exec=vocab
+Icon=vocab
+Terminal=false
+Categories=Utility;Education;
+StartupWMClass=vocab
